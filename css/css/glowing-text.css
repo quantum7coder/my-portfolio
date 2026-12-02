@@ -1,0 +1,43 @@
+/* ==========================================================================
+   GLOWING TEXT — Character-by-Character Glow Reveal for Descriptions
+   ========================================================================== */
+.gt-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.gt-char {
+  display: inline-block;
+  opacity: 0;
+  text-shadow: none;
+}
+
+.is-glowing .gt-char {
+  animation: gtCharReveal 0.5s ease-out var(--gt-delay, 0s) forwards;
+}
+
+@keyframes gtCharReveal {
+  0% {
+    opacity: 0;
+    text-shadow: none;
+  }
+  55% {
+    opacity: 1;
+    color: #ffffff;
+    text-shadow:
+      0 0 7px rgba(255, 255, 255, 0.63),
+      0 0 18px rgba(255, 255, 255, 0.63),
+      0 0 34px rgba(255, 255, 255, 0.63);
+  }
+  100% {
+    opacity: 0.92;
+    text-shadow: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gt-char {
+    opacity: 0.92;
+    animation: none;
+  }
+}

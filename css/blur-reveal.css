@@ -1,0 +1,24 @@
+/* ==========================================================================
+   BLUR REVEAL — Smooth Blur-to-Crisp Heading Reveal
+   ========================================================================== */
+.br-target {
+  opacity: 0;
+  filter: blur(12px);
+  transform: translateY(10px);
+  transition: opacity 0.65s ease, filter 0.65s ease, transform 0.65s ease;
+}
+
+.br-target.is-revealed {
+  opacity: 1;
+  filter: blur(0px);
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .br-target {
+    opacity: 1;
+    filter: none;
+    transform: none;
+    transition: none;
+  }
+}

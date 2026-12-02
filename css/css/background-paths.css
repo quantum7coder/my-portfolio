@@ -1,0 +1,48 @@
+/* ==========================================================================
+   BACKGROUND PATHS — Ambient SVG Bezier Motion Layer
+   ========================================================================== */
+.bg-paths-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  contain: strict;
+}
+
+.bg-paths-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.bg-path-line {
+  fill: none;
+  stroke-linecap: round;
+  animation: bgPathFlow var(--path-dur, 24s) linear var(--path-delay, 0s) infinite;
+}
+
+@keyframes bgPathFlow {
+  0% {
+    stroke-dashoffset: var(--path-len, 1200);
+    opacity: var(--path-op-low, 0.08);
+  }
+  50% {
+    stroke-dashoffset: 0;
+    opacity: var(--path-op-high, 0.22);
+  }
+  100% {
+    stroke-dashoffset: calc(var(--path-len, 1200) * -1);
+    opacity: var(--path-op-low, 0.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bg-path-line {
+    animation: none;
+    stroke-dashoffset: 0;
+    opacity: var(--path-op-low, 0.08);
+  }
+}

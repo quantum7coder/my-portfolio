@@ -510,3 +510,14 @@
   initPitWallRadio();
   initProjectFlips();
 })();
+
+/* ---------------- Indexed Journey Flip Cards ---------------- */
+document.querySelectorAll('.journey-flip-btn').forEach((btn) => {
+  btn.addEventListener('click', (e) => {
+    if (e.target.closest('a')) return;
+    const item = btn.closest('.journey-flip-item');
+    if (!item) return;
+    const flipped = item.classList.toggle('is-flipped');
+    btn.setAttribute('aria-expanded', String(flipped));
+  });
+});

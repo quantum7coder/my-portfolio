@@ -1,0 +1,140 @@
+/* ==========================================================================
+   STACKING CARDS — Scroll-Driven Project Showcase
+   ========================================================================== */
+.sc-stack {
+  position: relative;
+  margin-top: 24px;
+}
+
+.sc-card-wrap {
+  height: 76vh;
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+}
+
+.sc-card {
+  position: relative;
+  top: calc(-2vh + var(--sc-i, 0) * 22px);
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 980px);
+  height: 440px;
+  border-radius: 16px;
+  padding: 28px 32px;
+  transform-origin: top center;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.75);
+  color: #f6f4f0;
+  overflow: hidden;
+}
+
+.sc-title {
+  margin: 0;
+  font-size: 1.65rem;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+.sc-body {
+  display: flex;
+  gap: 28px;
+  height: calc(100% - 44px);
+  margin-top: 18px;
+  align-items: center;
+}
+
+.sc-copy {
+  width: 42%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sc-kicker {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #ff4829;
+}
+
+.sc-desc {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: rgba(246, 244, 240, 0.86);
+}
+
+.sc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sc-tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #f6f4f0;
+}
+
+.sc-media {
+  position: relative;
+  width: 58%;
+  height: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #0e0d0c;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sc-img-inner {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  transform-origin: center;
+}
+
+.sc-img-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .sc-card-wrap {
+    height: auto;
+    min-height: 0;
+    position: relative;
+    margin-bottom: 20px;
+  }
+  .sc-card {
+    top: 0;
+    height: auto;
+    padding: 22px 18px;
+  }
+  .sc-body {
+    flex-direction: column;
+    height: auto;
+  }
+  .sc-copy,
+  .sc-media {
+    width: 100%;
+  }
+  .sc-media {
+    height: 220px;
+  }
+}

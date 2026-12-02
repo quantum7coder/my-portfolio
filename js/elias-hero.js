@@ -27,59 +27,48 @@
 
   const PROJECTS = [
     {
-      label: '01 · Computer Vision',
-      title: 'NEURASYNC',
-      coverLines: ['NEURA', 'SYNC'],
-      topics: ['OpenCV', 'EasyOCR', 'AI Pipeline'],
-      art: 'sunrise',
-      colors: { cover: '#171412', type: '#f6f4f0', spine: '#ff4829' },
-      chapter: '01 / Architecture',
-      chapterTitle: 'Vehicle Intelligence',
-      text: 'A vehicle-intelligence and ANPR workflow exploring image processing, plate-region extraction and OCR within a structured AI pipeline.'
-    },
-    {
-      label: '02 · Collaborative AI',
-      title: 'ClassRoom Compass',
-      coverLines: ['CLASSROOM', 'COMPASS'],
-      topics: ['Team Project', 'AI Exploration'],
+      label: '01 · Collaborative AI',
+      title: 'ClassRoom Compass AI',
+      coverLines: ['CLASSROOM', 'COMPASS AI'],
+      topics: ['First Project', 'Team Build', 'AI Workflows'],
       art: 'lamp',
       colors: { cover: '#171412', type: '#171412', spine: '#8fb59a' },
-      chapter: '02 / Architecture',
+      chapter: '01 / Architecture',
       chapterTitle: 'Classroom Workflows',
-      text: 'A team-based learning project exploring how AI and software engineering can support classroom-oriented workflows.'
+      text: 'My first engineering project — a collaborative team build exploring how AI and software engineering can support classroom-oriented workflows.'
     },
     {
-      label: '03 · Climate & Civic Tech',
-      title: 'FloodWarden',
-      coverLines: ['FLOOD', 'WARDEN'],
-      topics: ['GIS', 'Data Science', 'Nowcasting'],
-      art: 'path',
-      colors: { cover: '#171412', type: '#171412', spine: '#b4a6d8' },
-      chapter: '03 / Architecture',
-      chapterTitle: 'Urban Flood Risk',
-      text: 'An urban flood-nowcasting concept coupling rainfall intelligence, terrain context and drainage-network data for neighbourhood-scale risk.'
-    },
-    {
-      label: '04 · Embedded Systems',
-      title: 'Drone & Robotics',
-      coverLines: ['DRONE &', 'ROBOTICS'],
+      label: '02 · Embedded Systems',
+      title: 'Perspective Drone',
+      coverLines: ['PERSPECTIVE', 'DRONE'],
       topics: ['Arduino', 'MPU6050', 'BLDC / ESC'],
       art: 'days',
       colors: { cover: '#171412', type: '#171412', spine: '#ff9f80' },
-      chapter: '04 / Architecture',
+      chapter: '02 / Architecture',
       chapterTitle: 'Flight & Control',
-      text: 'Hands-on work with Arduino flight-control experiments, MPU6050 sensors, BLDC motors, ESCs and RC robotics challenges.'
+      text: 'Hands-on drone & robotics engineering with Arduino flight-control experiments, MPU6050 sensors, BLDC motors, ESCs and RC challenges.'
     },
     {
-      label: '05 · Data Science',
-      title: 'Consistency Pipeline',
-      coverLines: ['LITERARY', 'PIPELINE'],
-      topics: ['Python', 'Pathway', 'FAISS'],
-      art: 'sunrise',
-      colors: { cover: '#171412', type: '#171412', spine: '#ff4829' },
-      chapter: '05 / Architecture',
+      label: '03 · Data Science · IIT KGP',
+      title: 'Novel AI',
+      coverLines: ['NOVEL', 'AI'],
+      topics: ['LLM', 'RAG', 'Pathway', 'IIT KGP'],
+      art: 'path',
+      colors: { cover: '#171412', type: '#171412', spine: '#b4a6d8' },
+      chapter: '03 / Architecture',
       chapterTitle: 'Vector Reasoning',
-      text: 'Retrieval-and-classification workflow for identifying consistency and contradiction in long-form novel passages using Sentence Transformers and FAISS.'
+      text: 'Literary consistency detection pipeline built with LLMs, RAG, Pathway, and FAISS for long-form narrative reasoning.'
+    },
+    {
+      label: '04 · Autonomous Vision · SIH',
+      title: 'NeuraSync',
+      coverLines: ['NEURA', 'SYNC'],
+      topics: ['Border Security', 'CCTV', 'Open Vision', 'OCR & ANPR'],
+      art: 'sunrise',
+      colors: { cover: '#171412', type: '#f6f4f0', spine: '#ff4829' },
+      chapter: '04 / Architecture',
+      chapterTitle: 'Autonomous Surveillance',
+      text: 'AI vision-based border security camera and CCTV surveillance system — a fully autonomous platform for open vision, OCR models and ANPR detection (SIH).'
     }
   ];
 

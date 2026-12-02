@@ -1315,6 +1315,10 @@
 .ea-has-cursor,
 .ea-has-cursor * { cursor: none !important; }
 body:has(.ea-hero.ea-has-cursor:hover) .cursor-halo { opacity: 0 !important; }
+.ea-hero.is-started .ea-portrait {
+  clip-path: inset(14% 0% 0% 0%);
+  object-position: center 24%;
+}
 
 @keyframes ea-breathe {
   0% { opacity: 0.55; transform: scale(1); }

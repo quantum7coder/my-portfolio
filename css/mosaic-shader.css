@@ -1,0 +1,47 @@
+/* ==========================================================================
+   MOSAIC SHADER BACKGROUND — Fixed WebGL Background Layer
+   ========================================================================== */
+.msb-root {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: radial-gradient(60% 50% at 50% 55%, #2a2b33, transparent 70%), #050506;
+  transition: background 0.8s ease;
+}
+
+.msb-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+
+.msb-root[data-sky="webgl"] .msb-canvas {
+  opacity: 1;
+}
+
+.msb-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(5, 5, 6, 0.45), transparent 22%, transparent 72%, rgba(5, 5, 6, 0.55));
+}
+
+.shell {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .msb-root,
+  .msb-canvas {
+    transition: none;
+  }
+}

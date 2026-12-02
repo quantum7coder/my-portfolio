@@ -1,0 +1,106 @@
+/* ==========================================================================
+   ACCORDION 05 — Technical Toolkit Collapsible Showcase
+   ========================================================================== */
+.acc05-wrap {
+  width: 100%;
+  max-width: 920px;
+  margin: 24px auto 0;
+}
+
+.acc05-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.acc05-trigger {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 12px 20px 24px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  text-align: left;
+  color: rgba(246, 244, 240, 0.25);
+  transition: color 0.22s ease, padding 0.22s ease;
+  font-family: inherit;
+}
+
+.acc05-trigger:hover {
+  color: rgba(246, 244, 240, 0.6);
+}
+
+.acc05-item[data-state="open"] .acc05-trigger {
+  color: #ff4829;
+  padding-bottom: 12px;
+}
+
+.acc05-num {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding-top: 6px;
+  flex-shrink: 0;
+}
+
+.acc05-title {
+  margin: 0;
+  font-size: clamp(1.5rem, 3.8vw, 2.9rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.acc05-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.24s ease-out;
+}
+
+.acc05-item[data-state="open"] .acc05-panel {
+  grid-template-rows: 1fr;
+}
+
+.acc05-panel-inner {
+  overflow: hidden;
+}
+
+.acc05-content {
+  padding: 0 24px 24px 64px;
+  color: rgba(246, 244, 240, 0.8);
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+.acc05-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.acc05-tag {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #f6f4f0;
+}
+
+@media (max-width: 640px) {
+  .acc05-trigger {
+    padding: 16px 8px;
+  }
+  .acc05-content {
+    padding: 0 8px 18px 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .acc05-trigger,
+  .acc05-panel {
+    transition: none;
+  }
+}

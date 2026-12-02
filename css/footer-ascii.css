@@ -1,0 +1,41 @@
+/* ==========================================================================
+   FOOTER ASCII ART — Visible Foreground Panel Beside Footer Split
+   ========================================================================== */
+.footer-split-section {
+  position: relative;
+}
+
+.footer-split-with-ascii {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.85fr;
+  align-items: stretch;
+}
+
+.footer-ascii-panel {
+  position: relative;
+  min-height: 300px;
+  background: #0b0d0e;
+  overflow: hidden;
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-ascii-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+  opacity: 1;
+}
+
+@media (max-width: 960px) {
+  .footer-split-with-ascii {
+    grid-template-columns: 1fr;
+  }
+  .footer-ascii-panel {
+    min-height: 260px;
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+}
