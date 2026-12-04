@@ -486,14 +486,39 @@
       <div class="f1-kicker-wrap"><span class="badge-cr7">#7 CRISTIANO RONALDO</span><span class="badge-cross">×</span><span class="badge-mv1">#1 MAX VERSTAPPEN</span></div>
       <h2>The Idols That Guide My Way</h2>
     </div>
-    <p class="f1-head-desc">Two uncompromising standards of human achievement. Hover or tap the card to flip between both legends.</p>
+    <p class="f1-head-desc">Two uncompromising standards of human achievement. Click or tap the card to flip between both legends.</p>
   </div>
-  <div class="flip-switch-bar">
-    <button class="flip-btn active" id="flipBtnMax" type="button" aria-label="Show Max Verstappen"><span class="f1-tag-num" style="color:#ffd100">#1</span> MAX VERSTAPPEN</button>
-    <button class="flip-toggle-circle" id="flipToggle" type="button" title="Click or hover to flip 3D card">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
-    </button>
-    <button class="flip-btn" id="flipBtnCr7" type="button" aria-label="Show Cristiano Ronaldo"><span class="f1-tag-num" style="color:#ff4d4d">#7</span> CRISTIANO RONALDO</button>
+  <div class="flip-stage-3d" id="idolFlipContainer">
+    <div class="flip-card-inner" id="idolFlipper">
+      <div class="flip-face flip-face-front" id="flipFrontMax">
+        <div class="idol-bg-layer" style="background-image: url('assets/Max Verstappen 4k.jpg');"></div>
+        <div class="idol-overlay-grad"></div>
+        <div class="idol-card-content">
+          <div class="idol-card-top">
+            <span class="badge-mv1">#1 MAX VERSTAPPEN</span>
+            <span class="idol-flip-hint">Click to flip ↻</span>
+          </div>
+          <div class="idol-card-bottom">
+            <h3>Relentless Precision</h3>
+            <p>Four-time Formula 1 World Champion. Unmatched racecraft, razor-sharp focus under pressure, and a refusal to settle for second.</p>
+          </div>
+        </div>
+      </div>
+      <div class="flip-face flip-face-back" id="flipBackCr7">
+        <div class="idol-bg-layer" style="background-image: url('assets/ronaldo after goal glow FIFA 2026.jpg');"></div>
+        <div class="idol-overlay-grad"></div>
+        <div class="idol-card-content">
+          <div class="idol-card-top">
+            <span class="badge-cr7">#7 CRISTIANO RONALDO</span>
+            <span class="idol-flip-hint">Click to flip ↻</span>
+          </div>
+          <div class="idol-card-bottom">
+            <h3>Obsessive Discipline</h3>
+            <p>900+ career goals. Five Ballon d'Ors. A living proof that consistency, work ethic, and self-belief outlast every limit.</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -502,13 +527,10 @@
     <div class="footer-split-left">
       <div><div class="kicker">Let's build something meaningful</div><h2>LET'S CREATE<br>TOGETHER ✦</h2></div>
       <p>Open to learning, collaboration, technical challenges and opportunities across software, robotics, computer vision and data science.</p>
-      <a class="btn-ink footer-pill-cta" href="mailto:priyanshu.dey.codes@gmail.com">
-        <span class="btn-ink-label">Get In Touch</span>
-        <span class="btn-arrow-slot" aria-hidden="true">
-          <svg class="btn-arrow-out" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
-          <svg class="btn-arrow-in" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
-        </span>
-      </a>
+      <div class="footer-qr-wrap">
+        <img src="assets/get-in-touch-qr.jpg" alt="Scan QR code to get in touch" class="footer-qr-img" width="136" height="136">
+        <span class="footer-qr-caption">Scan to get in touch</span>
+      </div>
     </div>
     <div class="footer-split-right">
       <div><div class="footer-available-tag"><span class="footer-available-dot" aria-hidden="true"></span> AVAILABLE FOR</div><h3>Engineering, AI &amp; Robotics Projects</h3></div>
